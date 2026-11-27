@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Xami: エンジニアが毎日使う道具と、その UI を作っています。" src="assets/banner-light.svg" width="100%">
+  <img alt="Xami · Retrofuturist: 昔の SF に出てきそうな道具を自分で使うために作っています。" src="assets/banner-light.svg" width="100%">
 </picture>
 
 <picture>
