@@ -102,9 +102,7 @@ def svg(c, total, days, langs, cur, longest, updated):
          "@keyframes g{from{transform:scaleY(0)}}@keyframes f{from{transform:scaleX(0)}}",
          "@media (prefers-reduced-motion: reduce){.grow,.fill{animation:none}}",
          "</style>",
-         f'<rect width="{W}" height="{H}" fill="{c["bg"]}"/>',
-         f'<rect x="{x0}" y="{y0}" width="{x1 - x0}" height="{y1 - y0}" fill="{c["panel"]}" stroke="{c["ui"]}" stroke-width="1.5"/>',
-         f'<rect x="{x0 + 14}" y="{y0 - 9}" width="84" height="18" fill="{c["bg"]}"/>',
+         f'<path d="M{x0+14},{y0} H{x0} V{y1} H{x1} V{y0} H{x0+14+84}" fill="none" stroke="{c["ui"]}" stroke-width="1.5"/>',
          f'<text x="{x0 + 22}" y="{y0 + 5}" font-family="{MONO}" font-size="14" font-weight="700" fill="{c["fg"]}">activity</text>']
 
     # 左: 数字

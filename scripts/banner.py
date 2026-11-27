@@ -11,10 +11,8 @@ def svg(c):
     x0, y0, x1, y1 = 12, 18, W-12, H-12
     s = []
     s.append(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">')
-    s.append(f'<rect width="{W}" height="{H}" fill="{c["bg"]}"/>')
-    s.append(f'<rect x="{x0}" y="{y0}" width="{x1-x0}" height="{y1-y0}" fill="{c["panel"]}" stroke="{c["ui"]}" stroke-width="1.5"/>')
+    s.append(f'<path d="M{x0+14},{y0} H{x0} V{y1} H{x1} V{y0} H{x0+14+52}" fill="none" stroke="{c["ui"]}" stroke-width="1.5"/>')
     # title in border
-    s.append(f'<rect x="{x0+14}" y="{y0-9}" width="52" height="18" fill="{c["bg"]}"/>')
     s.append(f'<text x="{x0+22}" y="{y0+5}" font-family="{MONO}" font-size="14" font-weight="700" fill="{c["fg"]}">xami</text>')
     lx = x0 + 24
     def line(y, parts):

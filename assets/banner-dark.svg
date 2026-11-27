@@ -1,7 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="236" viewBox="0 0 840 236">
-<rect width="840" height="236" fill="#15171C"/>
-<rect x="12" y="18" width="816" height="206" fill="#1A1D23" stroke="#707684" stroke-width="1.5"/>
-<rect x="26" y="9" width="52" height="18" fill="#15171C"/>
+<path d="M26,18 H12 V224 H828 V18 H78" fill="none" stroke="#707684" stroke-width="1.5"/>
 <text x="34" y="23" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'BIZ UDGothic', monospace" font-size="14" font-weight="700" fill="#D9DCE3">xami</text>
 <text x="36" y="56" font-size="15"><tspan font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'BIZ UDGothic', monospace" fill="#2FAA80" font-weight="400">~ % </tspan><tspan font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'BIZ UDGothic', monospace" fill="#D9DCE3" font-weight="400">whoami</tspan></text>
 <text x="36" y="80" font-size="15"><tspan font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'BIZ UDGothic', monospace" fill="#D9DCE3" font-weight="700">Xami</tspan></text>
