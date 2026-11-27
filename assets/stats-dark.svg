@@ -8,14 +8,14 @@
 <path d="M26,18 H12 V288 H828 V18 H110" fill="none" stroke="#707684" stroke-width="1.5"/>
 <text x="34" y="23" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#D9DCE3">activity</text>
 <text x="36" y="62" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9196A1">contributions</text>
-<text x="164" y="62" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#D9DCE3">2,634</text>
-<text x="164" y="77" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', Meiryo, 'Noto Sans JP', sans-serif" font-size="11" fill="#A7ACB6">過去1年</text>
+<text x="164" y="62" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#D9DCE3">2,638</text>
+<text x="164" y="77" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#A7ACB6">past year</text>
 <text x="36" y="96" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9196A1">streak</text>
-<text x="164" y="96" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#D9DCE3">6 日</text>
-<text x="164" y="111" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', Meiryo, 'Noto Sans JP', sans-serif" font-size="11" fill="#A7ACB6">最長 28 日</text>
+<text x="164" y="96" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#D9DCE3">6 days</text>
+<text x="164" y="111" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#A7ACB6">longest 28 days</text>
 <text x="36" y="130" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9196A1">active days</text>
-<text x="164" y="130" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#D9DCE3">116 日</text>
-<text x="164" y="145" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', Meiryo, 'Noto Sans JP', sans-serif" font-size="11" fill="#A7ACB6">過去1年</text>
+<text x="164" y="130" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#D9DCE3">116</text>
+<text x="164" y="145" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#A7ACB6">past year</text>
 <text x="342" y="48" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9196A1">last 30 days</text>
 <text x="804" y="48" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#A7ACB6">max 55/day</text>
 <rect x="342" y="126" width="11" height="4" fill="#2A2E36"/>
@@ -513,9 +513,10 @@
 <g class="grow">
 <rect x="777" y="126" width="11" height="4" fill="#72B2FF"/>
 <rect x="777" y="120" width="11" height="4" fill="#72B2FF"/>
+<rect x="777" y="114" width="11" height="4" fill="#72B2FF"/>
 </g>
 <text x="36" y="168" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9196A1">languages</text>
-<text x="804" y="168" text-anchor="end" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', Meiryo, 'Noto Sans JP', sans-serif" font-size="11" fill="#A7ACB6">公開リポジトリのみ</text>
+<text x="804" y="168" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#A7ACB6">public repos only</text>
 <rect x="36" y="180" width="4" height="8" fill="#2A2E36"/>
 <rect x="42" y="180" width="4" height="8" fill="#2A2E36"/>
 <rect x="48" y="180" width="4" height="8" fill="#2A2E36"/>

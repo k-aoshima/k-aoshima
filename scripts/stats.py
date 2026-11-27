@@ -107,14 +107,15 @@ def svg(c, total, days, langs, cur, longest, updated):
 
     # 左: 数字
     lx, ly = x0 + 24, y0 + 44
-    rows = [("contributions", f"{total:,}", "過去1年"),
-            ("streak", f"{cur} 日", f"最長 {longest} 日"),
-            ("active days", f"{sum(1 for _, n in days if n > 0)} 日", "過去1年")]
+    active = sum(1 for _, n in days if n > 0)
+    rows = [("contributions", f"{total:,}", "past year"),
+            ("streak", f"{cur} day{'s' if cur != 1 else ''}", f"longest {longest} days"),
+            ("active days", f"{active}", "past year")]
     for i, (k, v, note) in enumerate(rows):
         y = ly + i * 34
         o.append(f'<text x="{lx}" y="{y}" font-family="{MONO}" font-size="13" fill="{c["faint"]}">{k}</text>')
         o.append(f'<text x="{lx + 128}" y="{y}" font-family="{MONO}" font-size="18" font-weight="700" fill="{c["fg"]}">{esc(v)}</text>')
-        o.append(f'<text x="{lx + 128}" y="{y + 15}" font-family="{JP}" font-size="11" fill="{c["dim"]}">{esc(note)}</text>')
+        o.append(f'<text x="{lx + 128}" y="{y + 15}" font-family="{MONO}" font-size="11" fill="{c["dim"]}">{esc(note)}</text>')
 
     # 右上: 直近 30 日の棒（LED のブロックを縦に積む）
     last = [n for d, n in days if d <= today()][-30:]
@@ -140,7 +141,7 @@ def svg(c, total, days, langs, cur, longest, updated):
     top = sorted(langs.items(), key=lambda kv: -kv[1])[:TOP_LANGS]
     ty = y0 + 150
     o.append(f'<text x="{lx}" y="{ty}" font-family="{MONO}" font-size="13" fill="{c["faint"]}">languages</text>')
-    o.append(f'<text x="{x1 - 24}" y="{ty}" text-anchor="end" font-family="{JP}" font-size="11" fill="{c["dim"]}">公開リポジトリのみ</text>')
+    o.append(f'<text x="{x1 - 24}" y="{ty}" text-anchor="end" font-family="{MONO}" font-size="11" fill="{c["dim"]}">public repos only</text>')
     barx, barw = lx, (x1 - 24) - lx
     pitch = 6
     nblk = barw // pitch
