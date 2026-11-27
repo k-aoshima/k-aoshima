@@ -3,6 +3,11 @@
   <img alt="Xami: エンジニアが毎日使う道具と、その UI を作っています。" src="assets/banner-light.svg" width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img alt="活動: 過去1年のコントリビューション数、連続日数、直近30日の棒、公開リポジトリの言語の割合" src="assets/stats-light.svg" width="100%">
+</picture>
+
 ## 公開しているもの
 
 [**Kodou-ui**](https://github.com/k-aoshima/kodou-ui) は、エンジニアの道具のための UI・UX デザインシステムです。等幅の格子・罫線の枠・反転表示を残したまま、手応えと読みやすさを今の水準にします。Web と SwiftUI・AppKit の両方に 36 の部品があります。
