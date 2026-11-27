@@ -18,6 +18,11 @@ import urllib.request
 USER = "k-aoshima"
 EXCLUDE = {"k-aoshima", "lull-preview"}  # プロフィール自身と、ビルド成果物だけのリポジトリ
 TOP_LANGS = 5
+JST = dt.timezone(dt.timedelta(hours=9))
+
+
+def today():
+    return dt.datetime.now(JST).date().isoformat()
 
 THEMES = {
     "light": dict(bg="#F4F4EF", panel="#FBFBF8", fg="#20242B", dim="#575B63", faint="#666A72", ui="#84878D",
@@ -68,8 +73,8 @@ def fetch():
 
 
 def streaks(days):
-    today = dt.date.today().isoformat()
-    counts = [c for d, c in days if d <= today]
+    t = today()
+    counts = [c for d, c in days if d <= t]
     longest = run = 0
     for c in counts:
         run = run + 1 if c > 0 else 0
@@ -114,7 +119,7 @@ def svg(c, total, days, langs, cur, longest, updated):
         o.append(f'<text x="{lx + 128}" y="{y + 15}" font-family="{JP}" font-size="11" fill="{c["dim"]}">{esc(note)}</text>')
 
     # 右上: 直近 30 日の棒（LED のブロックを縦に積む）
-    last = [n for d, n in days if d <= dt.date.today().isoformat()][-30:]
+    last = [n for d, n in days if d <= today()][-30:]
     bx, base = x0 + 330, y0 + 112
     cell, gap, maxb = 4, 2, 11
     peak = max(last) if last and max(last) > 0 else 1
@@ -172,7 +177,7 @@ def main():
     out = sys.argv[1] if len(sys.argv) > 1 else "assets"
     total, days, langs = fetch()
     cur, longest = streaks(days)
-    updated = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).strftime("%Y-%m-%d")
+    updated = dt.datetime.now(JST).strftime("%Y-%m-%d")
     os.makedirs(out, exist_ok=True)
     for name, c in THEMES.items():
         with open(os.path.join(out, f"stats-{name}.svg"), "w") as f:
