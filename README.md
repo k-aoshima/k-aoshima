@@ -20,7 +20,6 @@
 | Andon | Claude とローカル LLM のセッションとメモリを見て、止める・外すを決める Mac アプリ |
 | Knobby | 押している間だけ話す音声入力と、声での Mac 操作 |
 | docx-studio | Word 互換の .docx ビューア / エディタ |
-| kobako | ローカル LLM のキャラが自分で考えて動く試験場 |
 
 ## 書いたもの
 
