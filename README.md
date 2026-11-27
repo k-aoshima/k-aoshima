@@ -32,7 +32,7 @@
 
 ## 開発環境
 
-| | |
+| 種類 | 使っているもの |
 |---|---|
 | エージェント | Claude Code |
 | ローカル LLM | LM Studio · Gemma 4 12B · Qwen 3.5 9B |
