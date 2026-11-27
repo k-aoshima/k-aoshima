@@ -9,6 +9,8 @@
 
 [紹介ページ](https://k-aoshima.github.io/kodou-ui/) ・ [見本帳](https://k-aoshima.github.io/kodou-ui/catalog/)
 
+[**Raiden**](https://github.com/k-aoshima/raiden) は、時期・種類・入手元の手がかりと「#」の絞り込みで、アプリとファイルを探して開く Mac のランチャーです。
+
 ## 作っているもの
 
 まだ公開していない、自分の Mac で毎日使っている道具です。
@@ -16,7 +18,6 @@
 | 名前 | 中身 |
 |---|---|
 | Andon | Claude とローカル LLM のセッションとメモリを見て、止める・外すを決める Mac アプリ |
-| Raiden | 時期・種類・入手元の手がかりと「#」の絞り込みで、アプリとファイルを探すランチャー |
 | Knobby | 押している間だけ話す音声入力と、声での Mac 操作 |
 | docx-studio | Word 互換の .docx ビューア / エディタ |
 | kobako | ローカル LLM のキャラが自分で考えて動く試験場 |
