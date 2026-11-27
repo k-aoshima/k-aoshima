@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="236" viewBox="0 0 840 236">
+<rect width="840" height="236" fill="#15171C"/>
+<rect x="12" y="18" width="816" height="206" fill="#1A1D23" stroke="#707684" stroke-width="1.5"/>
+<rect x="26" y="9" width="52" height="18" fill="#15171C"/>
+<text x="34" y="23" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'BIZ UDGothic', monospace" font-size="14" font-weight="700" fill="#D9DCE3">xami</text>
+<text x="36" y="56" font-size="15"><tspan font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'BIZ UDGothic', monospace" fill="#2FAA80" font-weight="400">~ % </tspan><tspan font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'BIZ UDGothic', monospace" fill="#D9DCE3" font-weight="400">whoami</tspan></text>
+<text x="36" y="80" font-size="15"><tspan font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'BIZ UDGothic', monospace" fill="#D9DCE3" font-weight="700">Xami</tspan></text>
+<text x="36" y="114" font-size="15"><tspan font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'BIZ UDGothic', monospace" fill="#2FAA80" font-weight="400">~ % </tspan><tspan font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'BIZ UDGothic', monospace" fill="#D9DCE3" font-weight="400">cat about.txt</tspan></text>
+<text x="36" y="138" font-size="15"><tspan font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', Meiryo, 'Noto Sans JP', sans-serif" fill="#D9DCE3" font-weight="400">エンジニアが毎日使う道具と、その UI を作っています。</tspan></text>
+<text x="36" y="162" font-size="15"><tspan font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', Meiryo, 'Noto Sans JP', sans-serif" fill="#A7ACB6" font-weight="400">見た目は CLI/TUI の懐かしい形、中身は今の質。</tspan></text>
+<text x="36" y="188" font-size="15"><tspan font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'BIZ UDGothic', monospace" fill="#2FAA80" font-weight="400">~ % </tspan><tspan font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'BIZ UDGothic', monospace" fill="#72B2FF" font-weight="400">█</tspan></text>
+<rect x="13" y="198" width="814" height="25" fill="#D9DCE3"/>
+<text x="24" y="215" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'BIZ UDGothic', monospace" font-size="13" font-weight="700" fill="#15171C">NORMAL</text>
+<text x="96" y="215" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'BIZ UDGothic', monospace" font-size="13" fill="#15171C">│ macOS · Swift · Python · TypeScript · local LLM</text>
+<text x="816" y="215" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'BIZ UDGothic', monospace" font-size="13" fill="#15171C">zenn.dev/bmexami</text>
+</svg>

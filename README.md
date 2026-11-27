@@ -1,11 +1,7 @@
-```text
-~ % whoami
-Xami
-
-~ % cat about.txt
-エンジニアが毎日使う道具と、その UI を作っています。
-見た目は CLI/TUI の懐かしい形、中身は今の質。
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Xami: エンジニアが毎日使う道具と、その UI を作っています。" src="assets/banner-light.svg" width="100%">
+</picture>
 
 ## 公開しているもの
 
@@ -17,13 +13,13 @@ Xami
 
 まだ公開していない、自分の Mac で毎日使っている道具です。
 
-```text
-andon        Claude とローカル LLM のセッションとメモリを見る
-raiden       手がかりと「#」でアプリとファイルを探すランチャー
-knobby       押している間だけ話す音声入力と、声での Mac 操作
-docx-studio  Word 互換の .docx ビューア / エディタ
-kobako       ローカル LLM のキャラが自分で考えて動く試験場
-```
+| 名前 | 中身 |
+|---|---|
+| Andon | Claude とローカル LLM のセッションとメモリを見て、止める・外すを決める Mac アプリ |
+| Raiden | 時期・種類・入手元の手がかりと「#」の絞り込みで、アプリとファイルを探すランチャー |
+| Knobby | 押している間だけ話す音声入力と、声での Mac 操作 |
+| docx-studio | Word 互換の .docx ビューア / エディタ |
+| kobako | ローカル LLM のキャラが自分で考えて動く試験場 |
 
 ## 書いたもの
 
@@ -36,12 +32,12 @@ kobako       ローカル LLM のキャラが自分で考えて動く試験場
 
 ## 開発環境
 
-```text
-agent      Claude Code
-local llm  LM Studio · Gemma 4 12B · Qwen 3.5 9B
-mac app    Swift / SwiftUI · AppKit（swiftc でビルド）
-web        TypeScript · Python
-device     ESP32-S3
-3d         Blender
-terminal   Ghostty
-```
+| | |
+|---|---|
+| エージェント | Claude Code |
+| ローカル LLM | LM Studio · Gemma 4 12B · Qwen 3.5 9B |
+| Mac アプリ | Swift / SwiftUI · AppKit（swiftc でビルド） |
+| Web | TypeScript · Python |
+| 機器 | ESP32-S3 |
+| 3D | Blender |
+| ターミナル | Ghostty |
