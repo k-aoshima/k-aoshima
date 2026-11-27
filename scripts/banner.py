@@ -23,8 +23,8 @@ def svg(c):
     s.append(line(y0+38, [("~ % ", c["green"], MONO, 400), ("whoami", c["fg"], MONO, 400)]))
     s.append(line(y0+62, [("Xami", c["fg"], MONO, 700), ("  ·  ", c["deco"], MONO, 400), ("Retrofuturist", c["blue"], MONO, 700)]))
     s.append(line(y0+96, [("~ % ", c["green"], MONO, 400), ("cat about.txt", c["fg"], MONO, 400)]))
-    s.append(line(y0+120, [("昔の SF に出てきそうな道具を自分で使うために作っています。", c["fg"], JP, 400)]))
-    s.append(line(y0+144, [("見た目は昔のターミナル、中身は今の技術です。", c["dim"], JP, 400)]))
+    s.append(line(y0+120, [("I build old sci-fi style tools for my own daily use.", c["fg"], MONO, 400)]))
+    s.append(line(y0+144, [("Retro terminal outside, modern tech inside.", c["dim"], MONO, 400)]))
     s.append(line(y0+170, [("~ % ", c["green"], MONO, 400), ("█", c["blue"], MONO, 400)]))
     # status line
     sy = y1 - 26
