@@ -73,6 +73,9 @@
 <rect x="402" y="78" width="11" height="4" fill="#2A2E36"/>
 <rect x="402" y="72" width="11" height="4" fill="#2A2E36"/>
 <rect x="402" y="66" width="11" height="4" fill="#2A2E36"/>
+<g class="grow">
+<rect x="402" y="126" width="11" height="4" fill="#72B2FF"/>
+</g>
 <rect x="417" y="126" width="11" height="4" fill="#2A2E36"/>
 <rect x="417" y="120" width="11" height="4" fill="#2A2E36"/>
 <rect x="417" y="114" width="11" height="4" fill="#2A2E36"/>
@@ -84,9 +87,6 @@
 <rect x="417" y="78" width="11" height="4" fill="#2A2E36"/>
 <rect x="417" y="72" width="11" height="4" fill="#2A2E36"/>
 <rect x="417" y="66" width="11" height="4" fill="#2A2E36"/>
-<g class="grow">
-<rect x="417" y="126" width="11" height="4" fill="#72B2FF"/>
-</g>
 <rect x="432" y="126" width="11" height="4" fill="#2A2E36"/>
 <rect x="432" y="120" width="11" height="4" fill="#2A2E36"/>
 <rect x="432" y="114" width="11" height="4" fill="#2A2E36"/>
@@ -219,6 +219,11 @@
 <rect x="597" y="78" width="11" height="4" fill="#2A2E36"/>
 <rect x="597" y="72" width="11" height="4" fill="#2A2E36"/>
 <rect x="597" y="66" width="11" height="4" fill="#2A2E36"/>
+<g class="grow">
+<rect x="597" y="126" width="11" height="4" fill="#72B2FF"/>
+<rect x="597" y="120" width="11" height="4" fill="#72B2FF"/>
+<rect x="597" y="114" width="11" height="4" fill="#72B2FF"/>
+</g>
 <rect x="612" y="126" width="11" height="4" fill="#2A2E36"/>
 <rect x="612" y="120" width="11" height="4" fill="#2A2E36"/>
 <rect x="612" y="114" width="11" height="4" fill="#2A2E36"/>
@@ -234,6 +239,14 @@
 <rect x="612" y="126" width="11" height="4" fill="#72B2FF"/>
 <rect x="612" y="120" width="11" height="4" fill="#72B2FF"/>
 <rect x="612" y="114" width="11" height="4" fill="#72B2FF"/>
+<rect x="612" y="108" width="11" height="4" fill="#72B2FF"/>
+<rect x="612" y="102" width="11" height="4" fill="#72B2FF"/>
+<rect x="612" y="96" width="11" height="4" fill="#72B2FF"/>
+<rect x="612" y="90" width="11" height="4" fill="#72B2FF"/>
+<rect x="612" y="84" width="11" height="4" fill="#72B2FF"/>
+<rect x="612" y="78" width="11" height="4" fill="#72B2FF"/>
+<rect x="612" y="72" width="11" height="4" fill="#72B2FF"/>
+<rect x="612" y="66" width="11" height="4" fill="#72B2FF"/>
 </g>
 <rect x="627" y="126" width="11" height="4" fill="#2A2E36"/>
 <rect x="627" y="120" width="11" height="4" fill="#2A2E36"/>
@@ -251,13 +264,6 @@
 <rect x="627" y="120" width="11" height="4" fill="#72B2FF"/>
 <rect x="627" y="114" width="11" height="4" fill="#72B2FF"/>
 <rect x="627" y="108" width="11" height="4" fill="#72B2FF"/>
-<rect x="627" y="102" width="11" height="4" fill="#72B2FF"/>
-<rect x="627" y="96" width="11" height="4" fill="#72B2FF"/>
-<rect x="627" y="90" width="11" height="4" fill="#72B2FF"/>
-<rect x="627" y="84" width="11" height="4" fill="#72B2FF"/>
-<rect x="627" y="78" width="11" height="4" fill="#72B2FF"/>
-<rect x="627" y="72" width="11" height="4" fill="#72B2FF"/>
-<rect x="627" y="66" width="11" height="4" fill="#72B2FF"/>
 </g>
 <rect x="642" y="126" width="11" height="4" fill="#2A2E36"/>
 <rect x="642" y="120" width="11" height="4" fill="#2A2E36"/>
@@ -270,12 +276,6 @@
 <rect x="642" y="78" width="11" height="4" fill="#2A2E36"/>
 <rect x="642" y="72" width="11" height="4" fill="#2A2E36"/>
 <rect x="642" y="66" width="11" height="4" fill="#2A2E36"/>
-<g class="grow">
-<rect x="642" y="126" width="11" height="4" fill="#72B2FF"/>
-<rect x="642" y="120" width="11" height="4" fill="#72B2FF"/>
-<rect x="642" y="114" width="11" height="4" fill="#72B2FF"/>
-<rect x="642" y="108" width="11" height="4" fill="#72B2FF"/>
-</g>
 <rect x="657" y="126" width="11" height="4" fill="#2A2E36"/>
 <rect x="657" y="120" width="11" height="4" fill="#2A2E36"/>
 <rect x="657" y="114" width="11" height="4" fill="#2A2E36"/>
@@ -287,6 +287,9 @@
 <rect x="657" y="78" width="11" height="4" fill="#2A2E36"/>
 <rect x="657" y="72" width="11" height="4" fill="#2A2E36"/>
 <rect x="657" y="66" width="11" height="4" fill="#2A2E36"/>
+<g class="grow">
+<rect x="657" y="126" width="11" height="4" fill="#72B2FF"/>
+</g>
 <rect x="672" y="126" width="11" height="4" fill="#2A2E36"/>
 <rect x="672" y="120" width="11" height="4" fill="#2A2E36"/>
 <rect x="672" y="114" width="11" height="4" fill="#2A2E36"/>
@@ -300,6 +303,11 @@
 <rect x="672" y="66" width="11" height="4" fill="#2A2E36"/>
 <g class="grow">
 <rect x="672" y="126" width="11" height="4" fill="#72B2FF"/>
+<rect x="672" y="120" width="11" height="4" fill="#72B2FF"/>
+<rect x="672" y="114" width="11" height="4" fill="#72B2FF"/>
+<rect x="672" y="108" width="11" height="4" fill="#72B2FF"/>
+<rect x="672" y="102" width="11" height="4" fill="#72B2FF"/>
+<rect x="672" y="96" width="11" height="4" fill="#72B2FF"/>
 </g>
 <rect x="687" y="126" width="11" height="4" fill="#2A2E36"/>
 <rect x="687" y="120" width="11" height="4" fill="#2A2E36"/>
@@ -314,11 +322,6 @@
 <rect x="687" y="66" width="11" height="4" fill="#2A2E36"/>
 <g class="grow">
 <rect x="687" y="126" width="11" height="4" fill="#72B2FF"/>
-<rect x="687" y="120" width="11" height="4" fill="#72B2FF"/>
-<rect x="687" y="114" width="11" height="4" fill="#72B2FF"/>
-<rect x="687" y="108" width="11" height="4" fill="#72B2FF"/>
-<rect x="687" y="102" width="11" height="4" fill="#72B2FF"/>
-<rect x="687" y="96" width="11" height="4" fill="#72B2FF"/>
 </g>
 <rect x="702" y="126" width="11" height="4" fill="#2A2E36"/>
 <rect x="702" y="120" width="11" height="4" fill="#2A2E36"/>
@@ -333,6 +336,8 @@
 <rect x="702" y="66" width="11" height="4" fill="#2A2E36"/>
 <g class="grow">
 <rect x="702" y="126" width="11" height="4" fill="#72B2FF"/>
+<rect x="702" y="120" width="11" height="4" fill="#72B2FF"/>
+<rect x="702" y="114" width="11" height="4" fill="#72B2FF"/>
 </g>
 <rect x="717" y="126" width="11" height="4" fill="#2A2E36"/>
 <rect x="717" y="120" width="11" height="4" fill="#2A2E36"/>
@@ -348,7 +353,6 @@
 <g class="grow">
 <rect x="717" y="126" width="11" height="4" fill="#72B2FF"/>
 <rect x="717" y="120" width="11" height="4" fill="#72B2FF"/>
-<rect x="717" y="114" width="11" height="4" fill="#72B2FF"/>
 </g>
 <rect x="732" y="126" width="11" height="4" fill="#2A2E36"/>
 <rect x="732" y="120" width="11" height="4" fill="#2A2E36"/>
@@ -364,6 +368,7 @@
 <g class="grow">
 <rect x="732" y="126" width="11" height="4" fill="#72B2FF"/>
 <rect x="732" y="120" width="11" height="4" fill="#72B2FF"/>
+<rect x="732" y="114" width="11" height="4" fill="#72B2FF"/>
 </g>
 <rect x="747" y="126" width="11" height="4" fill="#2A2E36"/>
 <rect x="747" y="120" width="11" height="4" fill="#2A2E36"/>
@@ -376,11 +381,6 @@
 <rect x="747" y="78" width="11" height="4" fill="#2A2E36"/>
 <rect x="747" y="72" width="11" height="4" fill="#2A2E36"/>
 <rect x="747" y="66" width="11" height="4" fill="#2A2E36"/>
-<g class="grow">
-<rect x="747" y="126" width="11" height="4" fill="#72B2FF"/>
-<rect x="747" y="120" width="11" height="4" fill="#72B2FF"/>
-<rect x="747" y="114" width="11" height="4" fill="#72B2FF"/>
-</g>
 <rect x="762" y="126" width="11" height="4" fill="#2A2E36"/>
 <rect x="762" y="120" width="11" height="4" fill="#2A2E36"/>
 <rect x="762" y="114" width="11" height="4" fill="#2A2E36"/>
@@ -392,6 +392,9 @@
 <rect x="762" y="78" width="11" height="4" fill="#2A2E36"/>
 <rect x="762" y="72" width="11" height="4" fill="#2A2E36"/>
 <rect x="762" y="66" width="11" height="4" fill="#2A2E36"/>
+<g class="grow">
+<rect x="762" y="126" width="11" height="4" fill="#72B2FF"/>
+</g>
 <rect x="777" y="126" width="11" height="4" fill="#2A2E36"/>
 <rect x="777" y="120" width="11" height="4" fill="#2A2E36"/>
 <rect x="777" y="114" width="11" height="4" fill="#2A2E36"/>
@@ -403,9 +406,6 @@
 <rect x="777" y="78" width="11" height="4" fill="#2A2E36"/>
 <rect x="777" y="72" width="11" height="4" fill="#2A2E36"/>
 <rect x="777" y="66" width="11" height="4" fill="#2A2E36"/>
-<g class="grow">
-<rect x="777" y="126" width="11" height="4" fill="#72B2FF"/>
-</g>
 <text x="36" y="168" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#9196A1">languages</text>
 <text x="804" y="168" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#A7ACB6">public repos only</text>
 <rect x="36" y="180" width="4" height="8" fill="#2A2E36"/>
@@ -672,5 +672,5 @@
 <rect x="13" y="262" width="814" height="25" fill="#D9DCE3"/>
 <text x="24" y="279" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#15171C">STATS</text>
 <text x="82" y="279" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#15171C">│ github.com/k-aoshima</text>
-<text x="816" y="279" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#15171C">updated 2026-11-30</text>
+<text x="816" y="279" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#15171C">updated 2026-12-01</text>
 </svg>
